@@ -1,18 +1,77 @@
-# 💫 About Me:
-🏢 I'm currently working as an Assistant Professor of Data Science at Dayananda Sagar University (DSU), Bangalore.<br><br>🔭 I’m currently focused on designing and delivering comprehensive curriculums in Machine Learning, Power BI, and Business Intelligence.<br><br>👯 I’m looking to collaborate on academic research, student-led data science projects, and pedagogical innovations.<br><br>🌱 I’m currently exploring Explainable AI (XAI) and automated assessment workflows to improve student learning outcomes.<br><br>💬 Ask me about structuring ML courses, academic pedagogy, or practical Data Analytics.
+<img src="./network.svg" width="100%" alt="Shashank Shekhar — Network security, federated learning, explainable AI and IoT">
 
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=Z_2zNv4AAAAJ&amp;hl=en"><b>Google Scholar</b></a> &nbsp; · &nbsp;
+  <a href="https://orcid.org/0009-0004-6403-8080"><b>ORCID</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shashanknitmz"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:shashanktara2612@gmail.com"><b>Email me ↗</b></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashanknitmz) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@mr_shekhar001) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashanktara2612@gmail.com) 
+I teach data science at **Dayananda Sagar University** in Bengaluru and study network security as a **PhD scholar at NIT Mizoram**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ShashankDS001&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ShashankDS001&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShashankDS001&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+A question I keep coming back to is **what makes a security alert worth someone’s time?** I study how devices can learn from one another while keeping traffic local, and how an analyst can tell why a model raised an alarm.
+
+## Would you trust this detector?
+
+Imagine a network with **10,000 connections**. Ten are attacks. A detector catches all ten and flags **1%** of ordinary traffic. If you pick one alert at random, how likely is it to be a real attack?
+
+<details>
+<summary><b>About 99%</b></summary>
+
+That 1% applies to ordinary connections. There are 9,990 of them, so even a small false alarm rate can fill the alert queue. Try counting the false alarms first.
+
+</details>
+
+<details>
+<summary><b>About 50%</b></summary>
+
+For half the alerts to be real, the detector would need to raise just ten false alarms. That would take a false alarm rate of roughly 0.1% here.
+
+</details>
+
+<details>
+<summary><b>About 9%</b></summary>
+
+**Exactly.** Expect about 100 false alarms alongside ten real ones. That gives us 10 ÷ 110 ≈ **9.1% precision**, even with perfect recall.
+
+That’s why I want to know how many alerts an analyst has to investigate for every attack they find.
+
+</details>
+
+## Research & teaching
+
+<details>
+<summary><b>01 &nbsp; Research questions</b> &nbsp; / &nbsp; IoT and 5G networks</summary>
+
+- **Federated learning** · Can a sensor benefit from other devices when their traffic patterns look very different?
+- **Explainable AI** · Which features drove an alert, and would the explanation hold up if the traffic changed slightly?
+- **5G Open RAN** · How should a detector respond to traffic it has never seen before?
+
+I work with Python, PyTorch, XGBoost and SHAP.
+
+</details>
+
+<details>
+<summary><b>02 &nbsp; Inside my classroom</b> &nbsp; / &nbsp; From storage to streaming</summary>
+
+I coordinate **Cloud Data Engineering** at DSU. I wrote a ten-experiment lab manual for AWS Academy Learner Lab, covering storage in **S3**, data transformation with **AWS Glue** and real-time streaming with **Kinesis**.
+
+I also teach machine learning, business intelligence, Power BI, discrete mathematics and graph theory.
+
+</details>
+
+<details>
+<summary><b>03 &nbsp; Academic path</b> &nbsp; / &nbsp; From electronics to network security</summary>
+
+| Year | Milestone |
+| --- | --- |
+| 2026 | Began my PhD in Computer Science and Engineering at NIT Mizoram |
+| 2025 | Joined Dayananda Sagar University as Assistant Professor in CSE (Data Science) |
+| 2025 | M.Tech in Data Science, NIT Mizoram |
+| 2023 | B.Tech in Electronics and Communication Engineering, NIT Mizoram |
+
+</details>
 
 ---
-[![](https://komarev.com/ghpvc/?username=ShashankDS001&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Working on intrusion detection or teaching machine learning?** [Tell me what you’re exploring ↗](mailto:shashanktara2612@gmail.com)
