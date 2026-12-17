@@ -38,6 +38,15 @@ That’s why I want to know how many alerts an analyst has to investigate for ev
 
 </details>
 
+## Selected teaching projects
+
+| Project | What you can try |
+| --- | --- |
+| [Sales prediction API](https://github.com/ShashankDS001/salesprediction) | Train a regression model and serve it with FastAPI and Docker. |
+| [Movie recommendations](https://github.com/ShashankDS001/Movie-Recommendations-System) | Explore item similarity using MovieLens ratings. |
+| [News classification](https://github.com/ShashankDS001/Fake-News-Prediction) | Build a text classifier with TF-IDF and logistic regression. |
+| [Brain MRI classification](https://github.com/ShashankDS001/Detecting-brain-tumors-from-MRI-images-using-a-deep-learning-approach-with-CNN) | Walk through an educational image classification example in Keras. |
+
 ## Research & teaching
 
 <details>
